@@ -56,7 +56,7 @@ Various resources are available to individuals and businesses for more informati
 
 > * Cyber security training courses provide in-depth education about identifying and preventing phishing attacks. 
 
-TL;DR 
+### **TL;DR** 
 
 Phishing attacks pose a grave danger to both individuals and businesses alike. By understanding their psychology, recognizing common types of phishing emails, and taking proactive measures against them, individuals can effectively protect themselves from such malicious attacks. To know more about [phishing simulations](https://redfoxsec.com/services/phishing-simulations-services/) [click here](https://redfoxsec.com/blog/phishing-simulations-with-gophish/) to check out our Blogpost on Complete Guide to Phishing Simulations.
 
